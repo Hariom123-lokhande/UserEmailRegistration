@@ -1,0 +1,84 @@
+@model UserEmailRegistration.Models.UserRegistrationViewModel
+
+@{
+    ViewData["Title"] = "User Registration";
+}
+
+<section class="registration-shell">
+    <div class="registration-card shadow-sm">
+        <div class="registration-copy">
+            <span class="eyebrow">MVC Registration</span>
+            <h1>Register a user and generate their login email.</h1>
+            <p>
+                Admin user details fill karega aur `Register User` click par entered email address par
+                registration email chali jayegi.
+            </p>
+            <div class="requirements-panel">
+                <h2>Password requirements</h2>
+                <ul>
+                    <li>At least 1 uppercase letter</li>
+                    <li>At least 1 lowercase letter</li>
+                    <li>At least 1 numeric digit</li>
+                    <li>At least 1 special character</li>
+                    <li>Minimum length: 10 characters</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="registration-form-panel">
+            @if (TempData["StatusMessage"] is string statusMessage)
+            {
+                <div class="alert alert-success" role="alert">
+                    @statusMessage
+                </div>
+            }
+
+            <form id="registrationForm" method="post" novalidate>
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <div class="mb-3">
+                    <label asp-for="FirstName" class="form-label"></label>
+                    <input asp-for="FirstName" class="form-control form-control-lg" />
+                    <span asp-validation-for="FirstName" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="LastName" class="form-label"></label>
+                    <input asp-for="LastName" class="form-control form-control-lg" />
+                    <span asp-validation-for="LastName" class="text-danger"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Email" class="form-label"></label>
+                    <input asp-for="Email" class="form-control form-control-lg" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+
+                <div class="mb-4">
+                    <label asp-for="TemporaryPassword" class="form-label"></label>
+                    <input asp-for="TemporaryPassword" class="form-control form-control-lg" />
+                    <span asp-validation-for="TemporaryPassword" class="text-danger"></span>
+                </div>
+
+                <div class="button-row">
+                    <button type="submit"
+                            asp-controller="Registration"
+                            asp-action="Register"
+                            class="btn btn-primary btn-lg">
+                        Register User
+                    </button>
+                    <button type="submit"
+                            asp-controller="Registration"
+                            asp-action="RegisterViaTemplate"
+                            class="btn btn-success btn-lg">
+                        Register User via Template
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

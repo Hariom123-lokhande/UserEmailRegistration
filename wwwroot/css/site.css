@@ -1,0 +1,133 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(255, 214, 153, 0.45), transparent 35%),
+    linear-gradient(135deg, #f6f8fb 0%, #eef4ff 45%, #fffdf7 100%);
+  margin-bottom: 60px;
+  color: #213048;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.registration-shell {
+  padding: 1.5rem 0 3rem;
+}
+
+.registration-card {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1.05fr 1fr;
+  padding: 2rem;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(143, 168, 203, 0.35);
+  backdrop-filter: blur(10px);
+}
+
+.registration-copy h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.registration-copy p {
+  color: #52637d;
+  font-size: 1.05rem;
+  max-width: 34rem;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: #e5eefc;
+  color: #20447c;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.requirements-panel,
+.registration-form-panel {
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid #d9e2f2;
+  padding: 1.5rem;
+}
+
+.requirements-panel h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.requirements-panel ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: #52637d;
+}
+
+.registration-form-panel {
+  box-shadow: 0 1.25rem 2.5rem rgba(30, 54, 91, 0.08);
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+.form-control {
+  border-radius: 14px;
+  border-color: #c8d6eb;
+  padding: 0.9rem 1rem;
+}
+
+.button-row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.button-row .btn {
+  border-radius: 999px;
+  padding-inline: 1.35rem;
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  .registration-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .registration-card {
+    padding: 1.25rem;
+    border-radius: 22px;
+  }
+
+  .button-row .btn {
+    width: 100%;
+  }
+}
