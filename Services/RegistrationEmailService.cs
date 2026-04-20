@@ -93,7 +93,6 @@ namespace UserEmailRegistration.Services
             {
                 client.Credentials = new NetworkCredential(_settings.SmtpUsername, _settings.SmtpPassword);
             }
-
             return client;
         }
 
