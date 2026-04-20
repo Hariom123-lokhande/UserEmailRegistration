@@ -151,10 +151,10 @@ Reads `wwwroot/templates/RegistrationTemplate.html` and dynamically replaces the
 ## 📷 Screenshots
 
 ### 1. Registration Form UI
-![Registration UI](./screenshots/Registration_UI.png)
+![Registration UI](screenshots/Registration_UI.png)
 
 ### 2. HTML Email (via Template)
-![HTML Email Template](./screenshots/HTML_Email_Template.png)
+![HTML Email Template](screenshots/HTML_Email_Template.png)
 
 ### 3. Plain Text Email
-![Plain Text Email](./screenshots/Plain_Text_Email.png)
+![Plain Text Email](screenshots/Plain_Text_Email.png)
